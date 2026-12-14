@@ -4,7 +4,7 @@
 
 ### One MCP server. Three databases. Zero context-switching.
 
-**Let AI agents like Claude Desktop talk to MongoDB, PostgreSQL and SQLite in plain English.**
+**Let AI agents like Claude Desktop talk to SQL, PostgreSQL and SQLite in plain English.**
 
 ![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933?logo=nodedotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript&logoColor=white)
